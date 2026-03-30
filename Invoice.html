@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+
+<head>
+    <style>
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            font-famaily: sans-serif;
+        }
+
+        th,
+        td {
+            border: 1px sild black;
+            padding: 10px;
+            text-align: left;
+        }
+
+        header-cell {
+            background-color: white;
+        }
+
+        text-conter {
+            text-align: center
+        }
+
+        text-right {
+            text-align: right
+        }
+    </style>
+</head>
+
+<body>
+    <!--Company Header-->
+    <table>
+        <tr>
+            <th colspan="5" class="header-cell">
+                <h2>The Electro Mart</h2>
+                <p>Northern Street<br>Greater South Avenue<br>Nwe York,10006,USA</p>
+            </th>
+        </tr>
+        <!--Invice info-->
+        <tr>
+            <td colspan="2">
+                <strong>Inboice:</strong>INV-00123<br>
+                <strong>Invoice Date:</strong>5th August 2026<br>
+            </td>
+            <td colspan="3">
+                <strong>Terms:</strong>Due on Receipt<br>
+                <strong>Due Date:</strong>05/08/2026<br>
+            </td>
+        </tr>
+        <!--Billing Info-->
+        <tr class="text-center">
+            <td colspan="2"><strong>Bill To</strong></td>
+            <td colspan="3"><strong>Ship To</strong></td>
+        </tr>
+        <tr>
+            <td colspan="2">Mr.Jacob Duffy<br>3214 Hade Lake Road,Maine</td>
+            <td colspan="3">1242 Hade Lake Road, Maine</td>
+        </tr>
+        <!--Item Header-->
+        <tr class="header-cell">
+            <th>#</th>
+            <th>Item Description</th>
+            <th>Qty</th <th>Rate</th>
+            <th>Amount</th>
+        </tr>
+        <!--Items-->
+        <tr>
+            <td>1</td>
+            <td><strong>Camera</strong><br>DSLR Camera with dvanced shooting....</td>
+            <td>1.00</td>
+            <td>$899.00</td>
+            <td>899.00</td>
+        </tr>
+        <tr>
+            <td>2</td>
+            <td><strong>Fitness Tracker</strong><br>Activity Tracker with heart rate....</td>
+            <td>1.00</td>
+            <td>$129.00</td>
+            <td>129.00</td>
+        </tr>
+        <!--Subtotal-->
+        <tr>
+            <td colspan="4" class="text-right"><strong>Subtotal</strong></td>
+            <td><strong>$1,028.00</strong></td>
+        </tr>
+    </table>
+    <h1 class="text-center">INVOICE</h1>
+
+</body>
+
+</html>
